@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these Pashto datasets, please cite them as below."
+title: "Pashto datasets: open Pashto speech, text and OCR data"
+authors:
+  - family-names: Jahani
+    given-names: Jandad
+    affiliation: Digital Pashto Association
+repository-code: "https://github.com/JandadJahani/pashto-datasets"
+url: "https://mozilladatacollective.com/datasets?q=pashto"
+keywords:
+  - Pashto
+  - speech recognition
+  - text-to-speech
+  - OCR
+  - dataset
+  - low-resource languages
